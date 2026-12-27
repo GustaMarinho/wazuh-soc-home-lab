@@ -22,6 +22,7 @@ Implantar um ambiente de monitoramento de segurança com o SIEM Wazuh, integrand
 - Linux Mint
 - Ubuntu server
 - Windows 7
+- Kali linux
 
 
 ## Passos
