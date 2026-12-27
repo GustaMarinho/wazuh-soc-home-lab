@@ -33,6 +33,6 @@ Implantar um ambiente de monitoramento de segurança com o SIEM Wazuh, integrand
 
 
 <img width="561" height="51" alt="KALI LINUX" src="https://github.com/user-attachments/assets/1d08194b-442a-4e2e-969f-c2fcaa03b9b7" />
-<img width="577" height="57" alt="LINUX MINT" src="https://github.com/user-attachments/assets/314c7159-7a6a-473c-8c6c-ee03cac327f1" />
+<img width="574" height="53" alt="LINUX MIN2" src="https://github.com/user-attachments/assets/43b8120d-a681-439b-974b-0a5821c38a52" />
 <img width="573" height="55" alt="UBUNTU SERVER" src="https://github.com/user-attachments/assets/637c1d38-7188-4adf-8084-db16fe236953" />
 <img width="578" height="58" alt="WINDOWS 7" src="https://github.com/user-attachments/assets/7589e6d9-35a2-4972-829b-b825108efa48" />
