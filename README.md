@@ -28,4 +28,4 @@ Implantar um ambiente de monitoramento de segurança com o SIEM Wazuh, integrand
 
 ### Instalar as VMs
 
-  Para começar o projeto, é preciso instalar todas as VMs necessárias para simular um ambiente real. Foi utilizado o ubuntu server para instalar o Wazuh server. o windows 7 e o linux mint serão utilizados para instalar o wazuh agent para coletar e encaminhar informações (foi usado o windows 7 para esse lab, respeitando os limites da máquina utilizada)
+  Para começar o projeto, é preciso instalar todas as VMs necessárias para simular um ambiente real. Foi utilizado o ubuntu server para instalar o Wazuh server. o windows 7 e o linux mint serão utilizados para instalar o wazuh agent para coletar e encaminhar informações e o kali linux para executar os ataques (foi usado o windows 7 para esse lab, respeitando os limites da máquina utilizada)
