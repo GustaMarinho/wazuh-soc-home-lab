@@ -36,3 +36,24 @@ Implantar um ambiente de monitoramento de segurança com o SIEM Wazuh, integrand
 <img width="574" height="53" alt="LINUX MIN2" src="https://github.com/user-attachments/assets/43b8120d-a681-439b-974b-0a5821c38a52" />
 <img width="573" height="55" alt="UBUNTU SERVER" src="https://github.com/user-attachments/assets/637c1d38-7188-4adf-8084-db16fe236953" />
 <img width="578" height="58" alt="WINDOWS 7" src="https://github.com/user-attachments/assets/7589e6d9-35a2-4972-829b-b825108efa48" />
+
+### Colocar todas as VMs em uma rede isolada
+
+É necessário colocar todas as VMs em uma rede isolada para diminuir os riscos e não comprometer a rede principal. Como a rede interna no virtual box não tem DHCP, é necessário setar um Ip fixo em cada máquina para que haja comunicação.
+
+### Instalando o Wazuh server 
+
+O wazuh server vai ser instalado no ubuntu server. primeiro devemos atualizar o ubuntu
+
+sudo apt update && sudo apt upgrade -y
+sudo apt install curl wget unzip -y
+
+### Instalar o assistente de instalação
+
+Vamos seguir o que está indicado na documentação https://documentation.wazuh.com/current/quickstart.html
+
+curl -sO https://packages.wazuh.com/production/5.x/installation-assistant/wazuh-install-5.0.0.sh
+
+### Baixar os componentes 
+
+sudo bash ./wazuh-install-5.0.0.sh -a -id
